@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Top Posts from r/ArtificialIntelligence</title>
+    <style>
+        body { font-family: sans-serif; margin: 2rem; }
+        h1 { margin-bottom: 1rem; }
+        .post { margin-bottom: 1.5rem; }
+    </style>
+</head>
+<body>
+    <h1>Top Posts from r/golang</h1>
+    {{range .}}
+        <div class="post">
+            <h3><a href="{{.URL}}" target="_blank">{{.Title}}</a></h3>
+            <p>by {{.Author}}</p>
+        </div>
+    {{end}}
+</body>
+</html>
